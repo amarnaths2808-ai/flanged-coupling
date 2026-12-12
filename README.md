@@ -45,3 +45,6 @@ A flanged coupling works by connecting two shafts through flanges. The torque is
 
 **9. RESULT:**
 Thus, the flanged coupling assembly was successfully completed, and its construction and working were studied.
+<img width="1912" height="1012" alt="image" src="https://github.com/user-attachments/assets/e9c8c11b-0a90-4c09-9fc0-a515c806bf17" />
+
+
